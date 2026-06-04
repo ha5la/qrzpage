@@ -1,0 +1,187 @@
+/* HA5LA - QRZ Page Custom CSS */
+
+#t_bio.biodiv {
+    background-color: #ffffff !important;
+}
+
+#csbody {
+    color: #1c1c1c;
+}
+
+#calldata {
+    color: #c67c00;
+}
+
+#biodata {
+    background: #ffffff;
+    color: #1c1c1c;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    line-height: 1.8;
+    padding: 1.5rem;
+    max-width: 860px;
+}
+
+#biodata h1 {
+    color: #c67c00;
+    font-size: 1.05rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    border-bottom: 1px solid #e8e8e8;
+    padding-bottom: 0.5rem;
+    margin: 2.5rem 0 1rem;
+}
+
+#biodata h2 {
+    color: #999999;
+    font-size: 0.8rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    margin: 1.8rem 0 0.4rem;
+}
+
+#biodata h3 {
+    color: #555555;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    margin: 1rem 0 0.3rem;
+}
+
+#biodata a {
+    color: #006fa6;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(0, 111, 166, 0.25);
+}
+
+#biodata a:hover {
+    color: #c67c00;
+    border-bottom-color: rgba(198, 124, 0, 0.4);
+}
+
+#biodata ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0.4rem 0 0.8rem;
+}
+
+#biodata ul li {
+    position: relative;
+    padding-left: 1.4rem;
+    margin: 0.15rem 0;
+}
+
+#biodata ul > li::before {
+    content: '>';
+    color: #c67c00;
+    position: absolute;
+    left: 0;
+    font-weight: 700;
+}
+
+#biodata ul ul li::before {
+    content: '-';
+    color: #cccccc;
+    font-weight: 400;
+}
+
+#biodata strong {
+    color: #111111;
+}
+
+#biodata p {
+    margin: 0.7rem 0;
+}
+
+#biodata img {
+    max-width: 100%;
+    height: auto !important;
+    display: block;
+    margin: 1.5rem auto;
+    border: 1px solid #e8e8e8;
+}
+
+#biodata iframe {
+    display: block;
+    margin: 1.2rem auto;
+    max-width: 100%;
+    border: 1px solid #e8e8e8 !important;
+}
+
+.region-info {
+    color: #aaaaaa;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    margin: 0 0 0.3rem;
+}
+
+.region-info strong {
+    color: #555555;
+}
+
+.morse-divider {
+    text-align: center;
+    color: #dddddd;
+    font-size: 0.72rem;
+    letter-spacing: 0.55em;
+    padding: 0.3rem 0;
+    margin: 0.3rem 0 1.8rem;
+}
+
+@keyframes morse-breathe {
+    0%, 100% { opacity: 0.4; }
+    50% { opacity: 1; }
+}
+
+.morse-divider {
+    animation: morse-breathe 7s ease-in-out infinite;
+}
+
+.mode-tag {
+    background: #c67c00;
+    color: #ffffff;
+    font-size: 0.65rem;
+    padding: 0.1rem 0.5rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    vertical-align: middle;
+    margin: 0 0.2rem;
+}
+
+.diploma-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem;
+    margin: 1rem 0;
+}
+
+.diploma-grid a {
+    display: block;
+    line-height: 0;
+    border-bottom: none;
+}
+
+.diploma-grid img {
+    width: 100%;
+    height: auto !important;
+    margin: 0;
+}
+
+.flag-counter {
+    margin: 2.5rem 0 0;
+    opacity: 0.5;
+    text-align: left;
+}
+
+.flag-counter a {
+    border-bottom: none;
+}
+
+.flag-counter img {
+    display: inline;
+    border: none !important;
+    margin: 0;
+    height: auto !important;
+}
